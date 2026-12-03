@@ -10,3 +10,4 @@ passsword = ""
 password = "".join(random.choice(chars) for i in range(length))
 
 print("Your password is:" + password)
+print("Done!")
